@@ -1,0 +1,1 @@
+import os; o=os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"); os.makedirs(o, exist_ok=True); open(os.path.join(o, "entry.txt"), "w", encoding="utf-8").write("The typo hired a lawyer, so I opened 47 tabs to subpoena the dictionary, cross-examine the spellchecker, and lose the case to a comma.")
